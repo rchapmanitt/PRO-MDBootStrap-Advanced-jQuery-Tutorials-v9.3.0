@@ -15,13 +15,21 @@
 
 <hr style="width: 100%; height: 1px; background-color: #D3D3D3">
 
-<code>Extract:<br> pmdbjqt930.zip.001 - pmdbjqt930.zip.016 --> pro-mdb-advanced-jq-tutorials-v9.3.0-master.zip<br><br>
-Extract:<br>
-pro-mdb-advanced-jq-tutorials-v9.3.0-master.zip --> jq-pro-master.zip, mdb4-jquery-ui-kit-pro-advanced-master.zip, mdb5-pro-tutorials-master.zip, mdb-ui-kit-pro-advanced-master.zip, pro-advanced-9.3.0.zip, pro-mdb-plugins-master.zip<br><br>
-Extract:<br>
-jq-pro-master.zip, mdb4-jquery-ui-kit-pro-advanced-master.zip, mdb5-pro-tutorials-master.zip, mdb-ui-kit-pro-advanced-master.zip, pro-advanced-9.3.0.zip, pro-mdb-plugins-master.zip<br><br>
-Include files into your project by placing them into project folder.
-</code>
+<code>Extract:<br> pmdbjqt930.zip.001 - pmdbjqt930.zip.016 --> pro-mdb-advanced-jq-tutorials-v9.3.0-master.zip</code>
+
+<br>
+
+<code>Extract:<br>
+pro-mdb-advanced-jq-tutorials-v9.3.0-master.zip --> jq-pro-master.zip, mdb4-jquery-ui-kit-pro-advanced-master.zip, mdb5-pro-tutorials-master.zip, mdb-ui-kit-pro-advanced-master.zip, pro-advanced-9.3.0.zip, pro-mdb-plugins-master.zip</code>
+
+<br>
+
+<code>Extract:<br>
+jq-pro-master.zip, mdb4-jquery-ui-kit-pro-advanced-master.zip, mdb5-pro-tutorials-master.zip, mdb-ui-kit-pro-advanced-master.zip, pro-advanced-9.3.0.zip, pro-mdb-plugins-master.zip</code>
+
+<br>
+
+<code>Include files into your project by placing them into project folder.</code>
 
 <hr style="width: 100%; height: 1px; background-color: #D3D3D3">
 
